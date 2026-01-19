@@ -39,3 +39,10 @@ def fake_model(pretrained = False, **kwargs):
         model.load_state_dict(torch.hub.load_state_dict_from_url(models_url['fake_model'], progress=True))
 
     return model
+
+
+
+def new():
+    print(f"hello")
+
+new()
