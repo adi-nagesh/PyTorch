@@ -13,6 +13,8 @@ apt-get update && \
 # Additional packages
 apt-get install -y ffmpeg libsm6 libxext6
 
+apt-get uupdate -y 
+
 # Activate python environment
 python3 -m venv venv
 source venv/bin/activate
